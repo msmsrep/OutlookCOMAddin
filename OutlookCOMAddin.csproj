@@ -1,0 +1,40 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <!-- <Nullable>enable</Nullable> -->
+    <!-- バージョン -->
+    <Version>0.1.0.0</Version>
+    <!-- pdbファイルを出力しない -->
+    <DebugType>none</DebugType>
+
+  </PropertyGroup>
+
+  <ItemGroup>
+
+    <Reference Include="System.Windows.Forms" />
+
+    <!-- COM参照はビルド時に含めない Private:false -->
+    <Reference Include="Extensibility">
+      <HintPath>Package\extensibility.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <Reference Include="Microsoft.Office.Interop.Outlook">
+      <HintPath>Package\Microsoft.Office.Interop.Outlook.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <Reference Include="Microsoft.Office.Core">
+      <HintPath>Package\OFFICE.DLL</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <!-- リボンのカスタマイズ用 -->
+    <EmbeddedResource Include="Ribbon\ExplorerRibbon.xml" />
+    <EmbeddedResource Include="Ribbon\ComposeRibbon.xml" />
+    <EmbeddedResource Include="Ribbon\ReadRibbon.xml" />
+  </ItemGroup>
+
+</Project>

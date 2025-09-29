@@ -1,0 +1,11 @@
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui">
+  <ribbon>
+    <tabs>
+      <tab idMso="TabNewMailMessage">
+        <group id="groupCompose" label="編集拡張">
+          <button id="btnCompose" label="編集機能" imageMso="HappyFace" onAction="btnCompose_onAction"/>
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>
